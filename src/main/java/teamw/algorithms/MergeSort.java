@@ -1,3 +1,5 @@
+// MergeSort implementation (feature branch)
+
 package teamw.algorithms;
 
 import teamw.metrics.Metrics;
