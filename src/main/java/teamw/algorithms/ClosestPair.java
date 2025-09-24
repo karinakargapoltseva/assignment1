@@ -1,3 +1,5 @@
+// feature: closest
+
 package teamw.algorithms;
 
 import teamw.metrics.Metrics;
