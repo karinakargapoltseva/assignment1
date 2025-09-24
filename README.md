@@ -18,7 +18,8 @@
 - `results.csv` – collected metrics
 - `report.pdf` – final report
 
-## How to run
+## How to 
+
 ```bash
 mvn test        # run all tests
 mvn compile     # compile project
